@@ -1,4 +1,4 @@
-👋 Hi, I’m @is-achan\
+👋 Hi, I’m Isabelle\
 📚 I'm a fourth-year student at the University of Toronto (CS specialist w/ Math and Stats minors)\
 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/isabelle-chan-) or Discord: ic0375
 
